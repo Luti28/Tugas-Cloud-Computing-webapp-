@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="id" class="h-full">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CepetDapet - Solusi Kebutuhan Barang Mendesak</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            box-sizing: border-box;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        .fade-in {
+            animation: fadeIn 0.8s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="h-full bg-gray-50">
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <h1 class="text-2xl font-bold text-indigo-600">CepetDapet</h1>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#" class="text-gray-700 hover:text-indigo-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Beranda</a>
+                        <a href="#" class="text-gray-700 hover:text-indigo-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Tentang</a>
+                        <a href="#" class="text-gray-700 hover:text-indigo-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Kontak</a>
+                        <button class="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded-lg text-sm font-medium transition-colors">Download App</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="gradient-bg text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center fade-in">
+                <h1 class="text-4xl md:text-6xl font-bold mb-6">
+                    CepetDapet
+                </h1>
+                <p class="text-xl md:text-2xl mb-4 text-indigo-100">
+                    Aplikasi Hyperlocal Pemenuhan Kebutuhan Barang Mendesak
+                </p>
+                <p class="text-lg md:text-xl mb-8 text-indigo-200">
+                    Berbasis Komunitas dan Lokasi
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button class="bg-white text-indigo-600 hover:bg-gray-100 px-8 py-3 rounded-lg font-semibold text-lg transition-colors">
+                        Download Sekarang
+                    </button>
+                    <button class="border-2 border-white text-white hover:bg-white hover:text-indigo-600 px-8 py-3 rounded-lg font-semibold text-lg transition-colors">
+                        Pelajari Lebih Lanjut
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                    Masalah yang Sering Kita Hadapi
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Pernahkah Anda mengalami situasi mendesak yang membutuhkan barang tertentu dalam waktu singkat?
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-red-50 p-6 rounded-xl card-hover">
+                    <div class="text-4xl mb-4">🎾</div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Siswa Butuh Raket</h3>
+                    <p class="text-gray-600">Malam hari baru ingat besok harus bawa raket badminton untuk pelajaran olahraga</p>
+                </div>
+                
+                <div class="bg-blue-50 p-6 rounded-xl card-hover">
+                    <div class="text-4xl mb-4">📽️</div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Mahasiswa Presentasi</h3>
+                    <p class="text-gray-600">Lupa membawa laser pointer atau kabel HDMI untuk presentasi esok hari</p>
+                </div>
+                
+                <div class="bg-green-50 p-6 rounded-xl card-hover">
+                    <div class="text-4xl mb-4">🪜</div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Kebutuhan Mendadak</h3>
+                    <p class="text-gray-600">Butuh tangga lipat, setrika uap, galon cadangan, atau helm tambahan secara tiba-tiba</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-indigo-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
+                        Solusi Cerdas untuk Kebutuhan Mendesak
+                    </h2>
+                    <p class="text-lg text-gray-600 mb-6">
+                        CepetDapet memungkinkan Anda memposting kebutuhan barang secara instan dan mencocokkannya dengan pengguna lain di sekitar lokasi yang memiliki barang tersebut.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="bg-indigo-600 text-white rounded-full p-2 mr-4 mt-1">
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900">Berbasis Komunitas</h4>
+                                <p class="text-gray-600">Menghubungkan tetangga dan komunitas lokal</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-indigo-600 text-white rounded-full p-2 mr-4 mt-1">
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900">Lokasi Real-time</h4>
+                                <p class="text-gray-600">Pencocokan berdasarkan jarak terdekat dengan GPS</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-indigo-600 text-white rounded-full p-2 mr-4 mt-1">
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900">Transaksi Fleksibel</h4>
+                                <p class="text-gray-600">COD, antar-jemput, atau titik temu sesuai kebutuhan</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-xl">
+                    <div class="text-center">
+                        <div class="text-6xl mb-4">📱</div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4">Cara Kerja Sederhana</h3>
+                        <div class="space-y-4 text-left">
+                            <div class="flex items-center">
+                                <span class="bg-indigo-600 text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold mr-3">1</span>
+                                <span class="text-gray-700">Posting kebutuhan barang dengan hashtag</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span class="bg-indigo-600 text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold mr-3">2</span>
+                                <span class="text-gray-700">Sistem mencocokkan dengan pengguna terdekat</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span class="bg-indigo-600 text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold mr-3">3</span>
+                                <span class="text-gray-700">Notifikasi instan ke pemilik barang</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span class="bg-indigo-600 text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold mr-3">4</span>
+                                <span class="text-gray-700">Transaksi cepat dan aman</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                    Teknologi Terdepan
+                </h2>
+                <p class="text-xl text-gray-600">
+                    Dibangun dengan teknologi modern untuk performa optimal
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="text-center p-6 bg-gray-50 rounded-xl card-hover">
+                    <div class="text-4xl mb-3">⚛️</div>
+                    <h3 class="font-semibold text-gray-900">React Native</h3>
+                    <p class="text-sm text-gray-600 mt-2">Cross-platform mobile development</p>
+                </div>
+                <div class="text-center p-6 bg-gray-50 rounded-xl card-hover">
+                    <div class="text-4xl mb-3">🔥</div>
+                    <h3 class="font-semibold text-gray-900">Firebase</h3>
+                    <p class="text-sm text-gray-600 mt-2">Real-time database & authentication</p>
+                </div>
+                <div class="text-center p-6 bg-gray-50 rounded-xl card-hover">
+                    <div class="text-4xl mb-3">📍</div>
+                    <h3 class="font-semibold text-gray-900">Geolocation</h3>
+                    <p class="text-sm text-gray-600 mt-2">GPS-based location matching</p>
+                </div>
+                <div class="text-center p-6 bg-gray-50 rounded-xl card-hover">
+                    <div class="text-4xl mb-3">🔔</div>
+                    <h3 class="font-semibold text-gray-900">Push Notification</h3>
+                    <p class="text-sm text-gray-600 mt-2">Instant real-time alerts</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="gradient-bg text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">
+                Siap Mengatasi Kebutuhan Mendesak Anda?
+            </h2>
+            <p class="text-xl mb-8 text-indigo-100">
+                Bergabunglah dengan komunitas CepetDapet dan rasakan kemudahan mendapatkan barang yang Anda butuhkan
+            </p>
+            <button class="bg-white text-indigo-600 hover:bg-gray-100 px-8 py-4 rounded-lg font-semibold text-lg transition-colors">
+                Download CepetDapet Sekarang
+            </button>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="col-span-2">
+                    <h3 class="text-2xl font-bold mb-4">CepetDapet</h3>
+                    <p class="text-gray-400 mb-4">
+                        Solusi cerdas untuk pemenuhan kebutuhan barang mendesak berbasis komunitas dan lokasi.
+                    </p>
+                    <p class="text-sm text-gray-500">
+                        © 2025 CepetDapet. Semua hak dilindungi.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Produk</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Mobile App</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Fitur</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Keamanan</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Dukungan</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Bantuan</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Kontak</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
